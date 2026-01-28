@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm George 👋
 
-<!--
-**geolep/geolep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Developer with 6+ years of experience building enterprise web applications using .NET / ASP.NET.
 
-Here are some ideas to get you started:
+My background includes CRM systems, dashboards, private areas and e-commerce platforms. Recently, I’ve been focusing on modern full-stack development and AI-powered projects, building complete applications end-to-end.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+- Backend: .NET / ASP.NET, REST APIs  
+- Frontend: HTML, CSS, JavaScript, React  
+- Database: SQL Server    
+- AI & Tooling: AI-assisted development (Cursor), API integrations  
+- Version Control: Git, TortoiseGit
+
+## 🚀 What I'm working on
+- Full-stack web applications for sports and productivity  
+- Mobile app project with AI-integration (iOS)  
+- Deploying applications to Azure  
+
+## 🎯 Currently open to
+- Full-remote Software Developer roles  
+- Full-stack or Backend opportunities  
+
+## 📫 Get in touch
+- LinkedIn: https://www.linkedin.com/in/george-lepadatu-713203162/
+
+Thanks for stopping by!
