@@ -1,14 +1,14 @@
 # Hi, I'm George 👋
 
-I'm a Software Developer with 6+ years of experience building enterprise web applications using .NET / ASP.NET.
+I'm a Software Developer with 6+ years of experience building enterprise web applications using .NET / ASP.NET / NextJS.
 
 My background includes CRM systems, dashboards, private areas and e-commerce platforms. Recently, I’ve been focusing on modern full-stack development and AI-powered projects, building complete applications end-to-end.
 
 ## 💻 Tech Stack
-- Backend: .NET / ASP.NET, REST APIs  
-- Frontend: HTML, CSS, JavaScript, React  
-- Database: SQL Server    
-- AI & Tooling: AI-assisted development (Cursor), API integrations  
+- Backend: .NET / ASP.NET, REST APIs , Python 
+- Frontend: HTML, CSS, JavaScript, React, NextJS  
+- Database: SQL Server  
+- AI & Tooling: AI-assisted development (Claude Code, Cursor, Codex), AI API integrations  
 - Version Control: Git, TortoiseGit
 
 ## 🚀 What I'm working on
